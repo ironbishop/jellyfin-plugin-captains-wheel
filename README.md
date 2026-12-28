@@ -20,6 +20,8 @@ And it's wheel-y cool.
 
 ## Screenshots
 
+https://github.com/user-attachments/assets/4f2065c2-1f50-4d58-a2ae-4ee0cb2c8862
+
 | Pick what goes on the wheel | Spin it |
 | --- | --- |
 | ![The wheel with a Spin button, buttons for movies, TV shows or everything, and the genres and libraries to choose from](docs/images/wheel.png) | ![The wheel while it is spinning, with the title that is passing the pointer](docs/images/spinning.png) |
